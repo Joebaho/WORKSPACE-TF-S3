@@ -3,7 +3,7 @@ locals {
 }
 
 resource "aws_s3_bucket" "site_bucket" {
-  bucket = "mbatchou-${local.env}-terraform-workspace-site"
+  bucket = "Joebaho-${local.env}-terraform-workspace-site"
 
 
   tags = {
